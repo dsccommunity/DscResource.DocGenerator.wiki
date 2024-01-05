@@ -1,4 +1,5 @@
-
+# Commands
+ 
 - [Add-NewLine](Add-NewLine)
 - [Edit-CommandDocumentation](Edit-CommandDocumentation)
 - [Home](Home)
