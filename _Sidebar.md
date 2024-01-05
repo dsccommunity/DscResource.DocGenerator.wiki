@@ -1,4 +1,6 @@
 # DscResource.DocGenerator Module
+
+## Commands
  
 - [Add-NewLine](Add-NewLine)
 - [Edit-CommandDocumentation](Edit-CommandDocumentation)
