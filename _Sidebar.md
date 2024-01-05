@@ -1,7 +1,5 @@
-### General
-- [Home](Home)
 
-### Commands
+- [Home](Home)
 - [Add-NewLine](Add-NewLine)
 - [Edit-CommandDocumentation](Edit-CommandDocumentation)
 - [Invoke-Git](Invoke-Git)
