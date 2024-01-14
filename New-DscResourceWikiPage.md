@@ -7,8 +7,8 @@ to use as public documentation for a module.
 ## SYNTAX
 
 ```
-New-DscResourceWikiPage [-OutputPath] <String> [-SourcePath] <String> [-BuiltModulePath] <String> [-Force]
- [<CommonParameters>]
+New-DscResourceWikiPage [-OutputPath] <String> [-SourcePath] <String> [-BuiltModulePath] <String>
+ [[-Metadata] <Hashtable>] [-Force] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -41,6 +41,31 @@ New-DscResourceWikiPage `
 
 This example shows how to generate wiki documentation for a specific module.
 
+### EXAMPLE 2
+```
+New-DscResourceWikiPage `
+    -SourcePath C:\repos\MyResource\source `
+    -BuiltModulePath C:\repos\MyResource\output\MyResource\1.0.0 `
+    -OutputPath C:\repos\MyResource\output\WikiContent `
+    -Metadata @{
+        MofResourceMetadata = @{
+            Type = 'MofResource'
+            Category = 'MOF-based resources'
+        }
+        ClassResourceMetadata = @{
+            Type = 'ClassResource'
+            Category = 'Class-based resources'
+        }
+        CompositeResourceMetadata = @{
+            Type = 'CompositeResource'
+            Category = 'Composites resources'
+        }
+    }
+```
+
+This example shows how to generate wiki documentation for a specific module
+and passing in metadata for the markdown files.
+
 ## PARAMETERS
 
 ### -BuiltModulePath
@@ -70,6 +95,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Metadata
+The metadata for the DSC resource markdown files.
+
+```yaml
+Type: Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
