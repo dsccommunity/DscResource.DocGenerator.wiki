@@ -1,7 +1,7 @@
 # Remove-MarkdownMetadataBlock
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Removes metadata from a Markdown file.
 
 ## SYNTAX
 
@@ -10,21 +10,23 @@ Remove-MarkdownMetadataBlock [-FilePath] <FileInfo> [-Force] [-WhatIf] [-Confirm
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+The Remove-MarkdownMetadataBlock function removes metadata from a Markdown file.
+It searches for a metadata marker ('---') and removes the content between
+the marker and the next occurrence of the marker.
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
+```
+Remove-MarkdownMetadataBlock -FilePath 'C:\Path\To\File.md'
 ```
 
-{{ Add example description here }}
+Removes the metadata from the specified Markdown file.
 
 ## PARAMETERS
 
 ### -FilePath
-{{ Fill FilePath Description }}
+Specifies the path to the Markdown file from which the metadata should be removed.
 
 ```yaml
 Type: FileInfo
@@ -32,14 +34,14 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: True (ByValue)
 Accept wildcard characters: False
 ```
 
 ### -Force
-{{ Fill Force Description }}
+Specifies that the sidebar should be created without any confirmation.
 
 ```yaml
 Type: SwitchParameter
@@ -48,7 +50,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -89,10 +91,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### System.IO.FileInfo
 ## OUTPUTS
 
-### System.Object
 ## NOTES
 
 ## RELATED LINKS
