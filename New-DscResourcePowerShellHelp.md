@@ -63,7 +63,8 @@ with a number will sort the examples in that order.
 Example directory structure:
 
     Examples
-        \MyResourceName
+        \---Resources
+            \---MyResourceName
                     1-FirstExample.ps1
                     2-SecondExample.ps1
                     3-ThirdExample.ps1
