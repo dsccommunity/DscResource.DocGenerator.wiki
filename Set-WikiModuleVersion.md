@@ -7,7 +7,8 @@ module version.
 ## SYNTAX
 
 ```
-Set-WikiModuleVersion [-Path] <String> [-ModuleVersion] <String> [<CommonParameters>]
+Set-WikiModuleVersion [-Path] <String> [-ModuleVersion] <String> 
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -66,5 +67,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
 
 

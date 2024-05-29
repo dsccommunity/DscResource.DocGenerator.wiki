@@ -8,7 +8,8 @@ for a DSC resource module.
 
 ```
 New-DscResourcePowerShellHelp [-ModulePath] <String> [[-DestinationModulePath] <String>]
- [[-OutputPath] <String>] [[-MarkdownCodeRegularExpression] <String[]>] [-Force] [<CommonParameters>]
+ [[-OutputPath] <String>] [[-MarkdownCodeRegularExpression] <String[]>] [-Force]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -216,5 +217,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 Line endings are hard-coded to CRLF to handle different platforms similar.
 
 ## RELATED LINKS
+
 
 

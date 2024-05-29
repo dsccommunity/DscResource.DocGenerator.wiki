@@ -6,7 +6,8 @@ Removes metadata from a Markdown file.
 ## SYNTAX
 
 ```
-Remove-MarkdownMetadataBlock [-FilePath] <FileInfo> [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-MarkdownMetadataBlock [-FilePath] <FileInfo> [-Force] [-WhatIf]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -96,5 +97,6 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## NOTES
 
 ## RELATED LINKS
+
 
 
