@@ -1,6 +1,6 @@
 # Welcome to the DscResource.DocGenerator wiki
 
-<sup>*DscResource.DocGenerator v0.12.2*</sup>
+<sup>*DscResource.DocGenerator v0.12.3-preview0001*</sup>
 
 For the task documentation please see the [README.md](https://github.com/dsccommunity/DscResource.DocGenerator/blob/main/README.md)
 
